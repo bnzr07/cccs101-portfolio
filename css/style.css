@@ -1,15 +1,5 @@
-/* ========================================================================
-   CCCS 101: Introduction to Computing
-   Lesson      : Web Development Fundamentals: Tools, HTML5 Semantics, and CSS Layouts
-   Section     : 11. Hands-on Laboratory Exercise 4: Constructing a Multi-Page Semantic Website
-   File        : css/lab4-base.css
-   Description : A copy of the Laboratory Exercise 4 stylesheet. eportfolio-
-                 additions.css loads after it and adds the e-portfolio rules.
-   ======================================================================== */
-
 /* ==========================================================================
-   CCCS 101: CORE DESIGN SYSTEM & STYLESHEET
-   Author: Tiffany Lyn O. Pandes, MSc.
+   E-Portfolio Stylesheet: Ebenezer M. Maninang, CCCS 101
    ========================================================================== */
 
 /* 0. Design Tokens: name each color and size once, then reuse it with var() */
@@ -40,8 +30,8 @@ body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
-    color: #1e293b;
-    background-color: #f8fafc;
+    color: var(--color-text);
+    background-color: var(--color-page);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -53,14 +43,14 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 1.25rem 2rem;
-    background-color: #ffffff;
-    border-bottom: 1px solid #e2e8f0;
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
 }
 
 .logo a {
     font-size: 1.25rem;
     font-weight: 700;
-    color: #1e3a8a;
+    color: var(--color-primary);
     text-decoration: none;
 }
 
@@ -71,7 +61,7 @@ body {
 }
 
 .nav-links a {
-    color: #475569;
+    color: var(--color-muted);
     text-decoration: none;
     font-weight: 500;
     transition: color 0.2s ease;
@@ -79,12 +69,12 @@ body {
 
 .nav-links a:hover,
 .nav-links a:focus {
-    color: #1e3a8a;
+    color: var(--color-primary);
 }
 
 .nav-links a.active {
-    color: #1e3a8a;
-    border-bottom: 2px solid #1e3a8a;
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-primary);
     padding-bottom: 0.25rem;
 }
 
@@ -104,13 +94,13 @@ body {
 
 .hero-section h1 {
     font-size: 2.25rem;
-    color: #0f172a;
+    color: var(--color-dark);
     margin-bottom: 0.75rem;
 }
 
 .subtitle {
     font-size: 1.125rem;
-    color: #64748b;
+    color: var(--color-subtle);
     margin-bottom: 1rem;
     font-weight: 500;
 }
@@ -125,9 +115,9 @@ body {
 
 .card {
     flex: 1 1 calc(33.333% - 1.5rem);
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 8px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
     padding: 1.75rem;
     display: flex;
     flex-direction: column;
@@ -142,19 +132,19 @@ body {
 
 .card h3 {
     font-size: 1.25rem;
-    color: #1e3a8a;
+    color: var(--color-primary);
     margin-bottom: 0.75rem;
 }
 
 .card p {
-    color: #475569;
+    color: var(--color-muted);
     margin-bottom: 1.5rem;
     font-size: 0.95rem;
 }
 
 .btn {
     display: inline-block;
-    color: #1e3a8a;
+    color: var(--color-primary);
     text-decoration: none;
     font-weight: 600;
     font-size: 0.9rem;
@@ -172,7 +162,7 @@ body {
 .section-title,
 .project-group > h2 {
     font-size: 1.5rem;
-    color: #0f172a;
+    color: var(--color-dark);
     margin-bottom: 1rem;
 }
 
@@ -185,7 +175,7 @@ body {
 
 /* 7. Semantic Footer */
 .site-footer {
-    background-color: #0f172a;
+    background-color: var(--color-dark);
     color: #94a3b8;
     text-align: center;
     padding: 2rem 1.5rem;
@@ -214,31 +204,8 @@ body {
         flex: 1 1 100%;
     }
 }
-/* ========================================================================
-   CCCS 101: Introduction to Computing
-   Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
-   Section     : 6. Design Polish: CSS Custom Properties and Visual Consistency
-                 7. Accessibility Audit: Testing Against WCAG 2.2
-                 3. Curating Artifacts: Selection, Preparation, and the Artifact Card
-                 5. Domain Exploration Pages: Applied Fields, Emerging Technology, and Local Needs
-                 4. Writing Reflective Narratives
-                 6. Design Polish: CSS Custom Properties and Visual Consistency
-   File        : css/eportfolio-additions.css
-   Description : Every CSS block from the e-portfolio lesson, in section
-                 order (0, then 13 to 19). Load it after lab4-base.css. In
-                 your own site these rules go at the end of css/style.css.
-   ======================================================================== */
 
-/* Token example from the lesson: the logo color now comes from var(--color-primary) */
-.logo a {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: var(--color-primary);
-    text-decoration: none;
-}
-
-/* Demo helper (not a lesson block): responsive images, as in section 9 of a finished
-   Lab 4 stylesheet. Without it the flowchart image would overflow its card. */
+/* Responsive images: never wider than their container */
 img {
     max-width: 100%;
     height: auto;
@@ -432,7 +399,7 @@ thead th {
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  outline: 3px solid var(--primary);
+  outline: 3px solid var(--color-primary);
   outline-offset: 2px;
 }
 
