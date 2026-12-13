@@ -410,3 +410,11 @@ thead th {
   font: inherit;
   cursor: pointer;
 }
+
+/* Peer review: give the About profile its own panel */
+.profile {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 2rem;
+}
