@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-Portfolio Components | CCCS 101 Example</title>
+    <title>Projects | Ebenezer M. Maninang E-Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -17,8 +17,8 @@
     <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="domains.html">Domains</a></li>
         <li><a href="reflections.html">Reflections</a></li>
         <li><a href="contact.html">Contact</a></li>
     </ul>
@@ -27,99 +27,111 @@
 
 <main id="main-content" class="container">
     <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">Every HTML and CSS example from the e-portfolio lesson on one page</p>
+        <h1>My Projects</h1>
+        <p class="subtitle">My best work from CCCS 101, with what I did and what I learned from each one.</p>
     </section>
 
-    <section class="project-group">
-        <h2>Artifact Cards</h2>
+    <section id="computational-thinking" class="project-group">
+        <h2>Computational Thinking</h2>
         <div class="cards-grid">
-<article class="card">
-    <h3>Payroll Computation Flowchart</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Flowchart | Skills: sequence, input and output</p>
-    <figure>
-        <img src="assets/images/payroll-flowchart.webp" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="800" height="450">
-        <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
-    </figure>
-    <p><strong>What I did:</strong> I turned a part-time worker's payslip into a flowchart, using parallelograms for input and output and rectangles for the gross and net pay computations.</p>
-    <p><strong>What I learned:</strong> Computing net pay before gross pay gives a wrong answer, so the order of steps is part of the logic.</p>
-</article>
 
-<article class="card">
-    <h3>Morning Commute Algorithm</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Pseudocode | Skills: selection, decomposition</p>
-    <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
+            <article class="card">
+                <h3>Grade Evaluation Flowchart</h3>
+                <p class="artifact-meta">Lab Activity 2 &bull; Flowchart Diagram &bull; Input Validation &amp; Branching</p>
+                <figure>
+                    <img src="assets/images/grade-flowchart.webp" alt="Flowchart starting at Start, reading a numerical score, checking if score is less than 0 or greater than 100, outputting Invalid score if true, or checking if score is greater than or equal to 75 to output Passed or Failed before reaching End" width="1000" height="750">
+                    <figcaption>My grade evaluation flowchart from Lab Activity 2.</figcaption>
+                </figure>
+                <p><strong>What I did:</strong> I designed a flowchart that reads a score, rejects any value below 0 or above 100, and then decides whether the student passed or failed using 75 as the passing mark.</p>
+                <p><strong>What I learned:</strong> Checking whether the input is valid before evaluating it matters, because without that first decision a score like 150 would wrongly print Passed.</p>
+            </article>
+
+            <article class="card">
+                <h3>Largest of Three Numbers</h3>
+                <p class="artifact-meta">Independent practice &bull; Pseudocode &bull; Selection &amp; Comparison</p>
+                <pre><code>START
+INPUT a, b, c
+SET largest = a
+IF b &gt; largest THEN
+    SET largest = b
 END IF
+IF c &gt; largest THEN
+    SET largest = c
+END IF
+DISPLAY largest
 END</code></pre>
-    <p><strong>What I did:</strong> I wrote pseudocode that chooses how I get to campus, based on the minutes left before class and the cash in my wallet.</p>
-    <p><strong>What I learned:</strong> The order of the conditions matters. If the jeepney check came first, the tricycle branch would never run.</p>
-</article>
+                <p><strong>What I did:</strong> I wrote pseudocode that finds the largest of three numbers by keeping track of the biggest value seen so far, and I traced it by hand with the inputs 4, 9, and 2.</p>
+                <p><strong>What I learned:</strong> Storing the current answer in one variable and updating it is simpler than comparing every pair, and the same idea would still work for ten numbers.</p>
+            </article>
+
         </div>
     </section>
 
-    <section class="project-group">
-        <h2>Reflection Block</h2>
-<article class="reflection">
-    <h3>The Farm Drone Case Study</h3>
-    <p class="artifact-meta">Laboratory Exercise 5 | Ethics case study</p>
-    <p><strong>What happened:</strong> My group analyzed a company whose crop-monitoring drones also filmed backyards and trained face recognition without consent. I mapped the stakeholders and matched each problem to the ACM Code of Ethics.</p>
-    <p><strong>So what:</strong> I first thought the drones were fine because they saved farmers money. The case showed me that a useful system can still cause harm when the people it records are never asked.</p>
-    <p><strong>Now what:</strong> Before I build any app that collects data, I will write down what data it needs, and leave out the rest.</p>
-</article>
-    </section>
-
-    <section class="project-group">
-        <h2>Domain Card and Accessible Table</h2>
+    <section id="systems-cli" class="project-group">
+        <h2>Systems and the Command Line</h2>
         <div class="cards-grid">
-<article class="card">
-    <h3>Disaster Risk Reduction: Flood Warnings</h3>
-    <p class="artifact-meta">Field 2 | Environmental computing</p>
-    <p><strong>What computing does:</strong> River level sensors and rain gauges send readings to a server, which compares them with alert thresholds and sends SMS warnings.</p>
-    <p><strong>Why it matters here:</strong> Towns in the Bicol River basin get earlier warnings, so families in low-lying areas can evacuate before the water rises.</p>
-</article>
+
+            <article class="card">
+                <h3>Binary and Decimal Conversion</h3>
+                <p class="artifact-meta">Independent practice &bull; Data Representation &bull; Place Value &amp; Base 2</p>
+                <figure>
+                    <ul>
+                        <li>13 in decimal = 1101 in binary (8 + 4 + 0 + 1)</li>
+                        <li>25 in decimal = 11001 in binary (16 + 8 + 0 + 0 + 1)</li>
+                        <li>101010 in binary = 42 in decimal (32 + 0 + 8 + 0 + 2 + 0)</li>
+                    </ul>
+                    <figcaption>Three conversions I worked out by hand using place values.</figcaption>
+                </figure>
+                <p><strong>What I did:</strong> I converted two decimal numbers to binary and one binary number back to decimal, writing out the place value of each bit to check my answers.</p>
+                <p><strong>What I learned:</strong> Each binary place is worth double the place to its right, so writing 1, 2, 4, 8, 16, 32 above the bits makes any conversion quick to check.</p>
+            </article>
+
+            <article class="card">
+                <h3>Navigating Folders with the Command Line</h3>
+                <p class="artifact-meta">Independent practice &bull; Command-Line Work &bull; File System Navigation</p>
+                <figure>
+                    <img src="assets/images/cli-commands.webp" alt="Git Bash window showing pwd printing the current folder, mkdir creating a folder named test-folder, cd moving into it, and ls listing its empty contents" width="1000" height="560">
+                    <figcaption>Creating and opening a folder in Git Bash.</figcaption>
+                </figure>
+                <p><strong>What I did:</strong> I used pwd to see where I was, mkdir to create a new folder, cd to move into it, and ls to list what it contained.</p>
+                <p><strong>What I learned:</strong> Every command runs in the current folder, so checking pwd first prevents me from creating files in the wrong place.</p>
+            </article>
+
         </div>
-<div class="table-wrap" tabindex="0" role="region" aria-labelledby="llm-table-caption">
-<table>
-    <caption id="llm-table-caption">One benefit and one risk of Large Language Models</caption>
-    <thead>
-        <tr>
-            <th scope="col">Aspect</th>
-            <th scope="col">Example</th>
-            <th scope="col">What a responsible user does</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <th scope="row">Benefit</th>
-            <td>Explains a hard idea, such as Flexbox axes, in simpler words and with new examples until it makes sense.</td>
-            <td>Uses it as a tutor, then writes the code alone.</td>
-        </tr>
-        <tr>
-            <th scope="row">Risk</th>
-            <td>Hallucination: it can invent facts, sources, or code functions that do not exist.</td>
-            <td>Checks every claim against a trusted source before using it.</td>
-        </tr>
-    </tbody>
-</table>
-</div>
     </section>
 
-<aside class="quick-facts">
-    <h2>Sources</h2>
-    <ul class="source-list">
-        <li><a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PAGASA: weather and flood information</a></li>
-        <li><a href="https://doh.gov.ph/" target="_blank" rel="noopener noreferrer">Department of Health</a></li>
-        <li><a href="https://privacy.gov.ph/" target="_blank" rel="noopener noreferrer">National Privacy Commission</a></li>
-        <li><cite>Applied Computing Domains, Emerging Technologies, and Professional Ethics</cite>, CCCS 101 lesson</li>
-    </ul>
-</aside>
+    <section id="networking-security" class="project-group">
+        <h2>Networking and Security</h2>
+        <div class="cards-grid">
+
+            <article class="card">
+                <h3>Testing a Network Connection with ping</h3>
+                <p class="artifact-meta">Independent practice &bull; Networking &bull; Connectivity Troubleshooting</p>
+                <figure>
+                    <img src="assets/images/ping-test.webp" alt="Command Prompt showing ping google.com sending four packets and receiving four replies, with the round-trip time of each reply in milliseconds" width="1000" height="560">
+                    <figcaption>Results of ping google.com on my laptop.</figcaption>
+                </figure>
+                <p><strong>What I did:</strong> I ran ping google.com to check whether my laptop could reach a server on the Internet and read the reply times and packet loss in the results.</p>
+                <p><strong>What I learned:</strong> ping shows two things at once: whether a host can be reached at all, and how long each round trip takes, which helps tell a dead connection from a slow one.</p>
+            </article>
+
+            <article class="card">
+                <h3>Spotting a Phishing Message</h3>
+                <p class="artifact-meta">Independent practice &bull; Cybersecurity &bull; Threat Awareness</p>
+                <figure>
+                    <ul>
+                        <li>The message creates urgency, saying the account will be locked within 24 hours.</li>
+                        <li>The link points to a look-alike address instead of the company's official website.</li>
+                        <li>It asks for a one-time PIN, which a real company never asks for by text.</li>
+                    </ul>
+                    <figcaption>Red flags I listed for a sample fake e-wallet text message.</figcaption>
+                </figure>
+                <p><strong>What I did:</strong> I studied a sample scam text message pretending to be from an e-wallet company and listed the warning signs that show it is fake.</p>
+                <p><strong>What I learned:</strong> Phishing works by rushing people, so the safest habit is to stop and open the official app myself instead of tapping any link in a message.</p>
+            </article>
+
+        </div>
+    </section>
 </main>
 
 <footer class="site-footer">
