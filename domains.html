@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-Portfolio Components | CCCS 101 Example</title>
+    <title>Domains | Ebenezer M. Maninang E-Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -27,99 +27,84 @@
 
 <main id="main-content" class="container">
     <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">Every HTML and CSS example from the e-portfolio lesson on one page</p>
+        <h1>Computing Beyond the Classroom</h1>
+        <p class="subtitle">How computing helps other fields, one technology to watch, and a need in my own community.</p>
     </section>
 
-    <section class="project-group">
-        <h2>Artifact Cards</h2>
+    <section id="applied-fields" class="project-group">
+        <h2>Applied Fields</h2>
         <div class="cards-grid">
-<article class="card">
-    <h3>Payroll Computation Flowchart</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Flowchart | Skills: sequence, input and output</p>
-    <figure>
-        <img src="assets/images/payroll-flowchart.webp" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="800" height="450">
-        <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
-    </figure>
-    <p><strong>What I did:</strong> I turned a part-time worker's payslip into a flowchart, using parallelograms for input and output and rectangles for the gross and net pay computations.</p>
-    <p><strong>What I learned:</strong> Computing net pay before gross pay gives a wrong answer, so the order of steps is part of the logic.</p>
-</article>
+            <article class="card">
+                <h3>Healthcare: Electronic Medical Records</h3>
+                <p class="artifact-meta">Field 1 &bull; Health informatics</p>
+                <p><strong>What computing does:</strong> Clinics store each patient's history, allergies, and test results in a database instead of paper folders, so a doctor can search and open a record in seconds.</p>
+                <p><strong>Why it matters here:</strong> In rural towns where patients may visit different health centers, a digital record means a doctor does not have to guess about past illnesses or medicines, which lowers the chance of a dangerous mistake.</p>
+            </article>
 
-<article class="card">
-    <h3>Morning Commute Algorithm</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Pseudocode | Skills: selection, decomposition</p>
-    <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
-END IF
-END</code></pre>
-    <p><strong>What I did:</strong> I wrote pseudocode that chooses how I get to campus, based on the minutes left before class and the cash in my wallet.</p>
-    <p><strong>What I learned:</strong> The order of the conditions matters. If the jeepney check came first, the tricycle branch would never run.</p>
-</article>
+            <article class="card">
+                <h3>Agriculture: Weather and Market Apps for Farmers</h3>
+                <p class="artifact-meta">Field 2 &bull; Digital agriculture</p>
+                <p><strong>What computing does:</strong> Mobile apps collect weather forecasts and current market prices and send them to farmers' phones, sometimes with planting and harvest reminders.</p>
+                <p><strong>Why it matters here:</strong> Many families in Camarines Sur depend on rice farming. Knowing when heavy rain is coming, or what buyers are paying, helps farmers protect their harvest and avoid selling too cheaply.</p>
+            </article>
         </div>
     </section>
 
-    <section class="project-group">
-        <h2>Reflection Block</h2>
-<article class="reflection">
-    <h3>The Farm Drone Case Study</h3>
-    <p class="artifact-meta">Laboratory Exercise 5 | Ethics case study</p>
-    <p><strong>What happened:</strong> My group analyzed a company whose crop-monitoring drones also filmed backyards and trained face recognition without consent. I mapped the stakeholders and matched each problem to the ACM Code of Ethics.</p>
-    <p><strong>So what:</strong> I first thought the drones were fine because they saved farmers money. The case showed me that a useful system can still cause harm when the people it records are never asked.</p>
-    <p><strong>Now what:</strong> Before I build any app that collects data, I will write down what data it needs, and leave out the rest.</p>
-</article>
-    </section>
+    <section id="emerging-tech" class="project-group">
+        <h2>Emerging Technology: The Internet of Things</h2>
+        <p>The Internet of Things (IoT) means everyday objects that have small sensors and an Internet connection, so they can send data or be controlled without a person touching them. Examples include smart electric meters, soil moisture sensors in farms, and wearable watches that track heart rate. Each device collects a small amount of data, but together they can show patterns that people would not notice on their own. IoT is growing quickly because sensors and mobile data have become cheap.</p>
 
-    <section class="project-group">
-        <h2>Domain Card and Accessible Table</h2>
-        <div class="cards-grid">
-<article class="card">
-    <h3>Disaster Risk Reduction: Flood Warnings</h3>
-    <p class="artifact-meta">Field 2 | Environmental computing</p>
-    <p><strong>What computing does:</strong> River level sensors and rain gauges send readings to a server, which compares them with alert thresholds and sends SMS warnings.</p>
-    <p><strong>Why it matters here:</strong> Towns in the Bicol River basin get earlier warnings, so families in low-lying areas can evacuate before the water rises.</p>
-</article>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="iot-table-caption">
+        <table>
+            <caption id="iot-table-caption">One benefit and one risk of the Internet of Things</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Aspect</th>
+                    <th scope="col">Example</th>
+                    <th scope="col">How to handle it responsibly</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Benefit</th>
+                    <td>A soil moisture sensor tells a farmer exactly when a field needs water, saving water and labor.</td>
+                    <td>Use the data to support decisions, and keep the farmer in control of the final choice.</td>
+                </tr>
+                <tr>
+                    <th scope="row">Risk</th>
+                    <td>Devices with weak default passwords can be hacked and used to spy on homes or attack other systems.</td>
+                    <td>Change default passwords, install updates, and buy devices from makers that release security fixes.</td>
+                </tr>
+            </tbody>
+        </table>
         </div>
-<div class="table-wrap" tabindex="0" role="region" aria-labelledby="llm-table-caption">
-<table>
-    <caption id="llm-table-caption">One benefit and one risk of Large Language Models</caption>
-    <thead>
-        <tr>
-            <th scope="col">Aspect</th>
-            <th scope="col">Example</th>
-            <th scope="col">What a responsible user does</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <th scope="row">Benefit</th>
-            <td>Explains a hard idea, such as Flexbox axes, in simpler words and with new examples until it makes sense.</td>
-            <td>Uses it as a tutor, then writes the code alone.</td>
-        </tr>
-        <tr>
-            <th scope="row">Risk</th>
-            <td>Hallucination: it can invent facts, sources, or code functions that do not exist.</td>
-            <td>Checks every claim against a trusted source before using it.</td>
-        </tr>
-    </tbody>
-</table>
-</div>
     </section>
 
-<aside class="quick-facts">
-    <h2>Sources</h2>
-    <ul class="source-list">
-        <li><a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PAGASA: weather and flood information</a></li>
-        <li><a href="https://doh.gov.ph/" target="_blank" rel="noopener noreferrer">Department of Health</a></li>
-        <li><a href="https://privacy.gov.ph/" target="_blank" rel="noopener noreferrer">National Privacy Commission</a></li>
-        <li><cite>Applied Computing Domains, Emerging Technologies, and Professional Ethics</cite>, CCCS 101 lesson</li>
-    </ul>
-</aside>
+    <section id="local-needs" class="project-group">
+        <h2>A Local Technology Need: Barangay Document Requests</h2>
+
+        <h3>The need</h3>
+        <p>In many barangays, residents still request documents such as barangay clearances and certificates in person, and staff write the requests in a logbook. Residents often wait in line for a long time, and staff must search paper records by hand.</p>
+
+        <h3>Who is affected</h3>
+        <p>Residents who work or study during office hours, senior citizens who find long waits tiring, and barangay staff who handle many requests each day.</p>
+
+        <h3>A computing solution</h3>
+        <p>A simple online request form, connected to a small database, would let residents submit requests from their phones and receive a text message when the document is ready for pickup. Staff could search and track requests instead of flipping through logbooks.</p>
+
+        <h3>A risk to manage</h3>
+        <p>The system would store residents' names, addresses, and other personal data. It must be protected with strong passwords and limited staff access, collect only the data it needs, and follow the Data Privacy Act of 2012.</p>
+    </section>
+
+    <aside class="quick-facts">
+        <h2>Sources</h2>
+        <ul class="source-list">
+            <li><a href="https://www.who.int/health-topics/digital-health" target="_blank" rel="noopener noreferrer">World Health Organization: Digital health</a></li>
+            <li><a href="https://www.fao.org/digital-agriculture/en/" target="_blank" rel="noopener noreferrer">Food and Agriculture Organization: e-Agriculture</a></li>
+            <li><a href="https://www.ibm.com/think/topics/internet-of-things" target="_blank" rel="noopener noreferrer">IBM: What is the Internet of Things?</a></li>
+            <li><cite>Applied Computing Domains, Emerging Technologies, and Professional Ethics</cite>, CCCS 101 lesson</li>
+        </ul>
+    </aside>
 </main>
 
 <footer class="site-footer">
