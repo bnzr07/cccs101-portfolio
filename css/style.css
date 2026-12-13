@@ -378,3 +378,37 @@ thead th {
         transform: none;
     }
 }
+
+/* About page: photo beside text */
+.profile {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.profile-photo {
+  width: 250px;
+  height: auto;
+  border-radius: var(--radius);
+  flex-shrink: 0;
+}
+
+.profile dt {
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+.profile dd {
+  margin-left: 0;
+}
+
+/* Phones: stack photo above text */
+@media (max-width: 600px) {
+  .profile {
+    flex-direction: column;
+  }
+  .profile-photo {
+    width: 100%;
+    max-width: 250px;
+  }
+}
